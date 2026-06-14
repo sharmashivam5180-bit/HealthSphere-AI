@@ -1,0 +1,8 @@
+{
+  "name": "HealthSphere AI",
+  "description": "Enterprise-grade healthcare operations platform featuring clinical records, interactive modular anatomy visualization, AI-powered multi-agent diagnostics, and administrative predictive models.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
